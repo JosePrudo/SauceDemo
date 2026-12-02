@@ -1,0 +1,37 @@
+{
+  "name": "saucedemo",
+  "version": "1.0.0",
+  "description": "Repositorio para practicar automatización con página de SauceDemo en Playwright",
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "clean": "rimraf target",
+    "test:execute": "playwright test",
+    "test:report": "serenity-bdd run --features ./tests --destination ./target/site/serenity",
+    "serenity:update": "serenity-bdd update --ignoreSSL",
+    "postinstall": "npm run serenity:update",
+    "lint:types": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JosePrudo/SauceDemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JosePrudo/SauceDemo/issues"
+  },
+  "homepage": "https://github.com/JosePrudo/SauceDemo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@serenity-js/console-reporter": "^3.44.1",
+    "@serenity-js/core": "^3.44.1",
+    "@serenity-js/playwright-test": "^3.44.1",
+    "@serenity-js/serenity-bdd": "^3.44.1",
+    "@serenity-js/web": "^3.44.1",
+    "@types/node": "^26.6.11",
+    "rimraf": "^6.1.4",
+    "typescript": "^7.0.2"
+  }
+}
